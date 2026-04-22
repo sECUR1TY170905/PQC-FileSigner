@@ -1,0 +1,60 @@
+BAO CAO DO LUONG HIEU NANG ML-DSA-65 — PQC-FileSigner
+========================================================================
+Thoi gian do (UTC): 2026-04-02T07:26:06Z
+He dieu hanh: Windows 10.0.26200
+Kien truc CPU: AMD64
+Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+pqcrypto version: 0.4.0
+Thuat toan: ML-DSA-65
+So vong lap: 5
+
+1. KICH THUOC KHOA
+------------------------------------------------------------------------
+  Khoa cong khai (Public Key):      1952 bytes
+  Khoa bi mat  (Private Key):       4032 bytes
+
+2. SINH KHOA (Key Generation)
+------------------------------------------------------------------------
+  Trung binh (avg): 0.4389 ms
+  Nhanh nhat (min): 0.1675 ms
+  Cham nhat  (max): 1.4797 ms
+  Do lech chuan  :  0.5819 ms
+
+3. KY SO (Signing) — theo kich thuoc du lieu
+------------------------------------------------------------------------
+  [1 KB]
+    Kich thuoc du lieu :       1024 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 0.2864 ms  Min: 0.2384 ms  Max: 0.3620 ms  Stdev: 0.0470 ms
+
+  [10 KB]
+    Kich thuoc du lieu :      10240 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 0.5763 ms  Min: 0.3247 ms  Max: 0.9244 ms  Stdev: 0.2718 ms
+
+  [100 KB]
+    Kich thuoc du lieu :     102400 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 1.0180 ms  Min: 0.9537 ms  Max: 1.1707 ms  Stdev: 0.0890 ms
+
+  [1 MB]
+    Kich thuoc du lieu :    1048576 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 3.8824 ms  Min: 3.5702 ms  Max: 4.3863 ms  Stdev: 0.3348 ms
+
+4. XAC THUC (Verification) — theo kich thuoc du lieu
+------------------------------------------------------------------------
+  [1 KB]
+    Avg: 0.1564 ms  Min: 0.1134 ms  Max: 0.2414 ms  Stdev: 0.0560 ms
+
+  [10 KB]
+    Avg: 0.1494 ms  Min: 0.1387 ms  Max: 0.1798 ms  Stdev: 0.0176 ms
+
+  [100 KB]
+    Avg: 0.4835 ms  Min: 0.4035 ms  Max: 0.6769 ms  Stdev: 0.1126 ms
+
+  [1 MB]
+    Avg: 4.0935 ms  Min: 3.5774 ms  Max: 4.3904 ms  Stdev: 0.3373 ms
+
+========================================================================
+Ket thuc bao cao.

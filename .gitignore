@@ -1,0 +1,25 @@
+# --- 1. KHÓA BẢO MẬT (TUYỆT ĐỐI KHÔNG PUSH) ---
+keys/private_key.bin
+*.key
+*.priv
+
+# --- 2. MÔI TRƯỜNG PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# --- 3. FILE THỰC THI & BUILD CỦA DỰ ÁN ---
+# Chặn đẩy file exe nặng lên Git
+*.exe
+PQC-FileSigner.exe
+build/
+dist/
+*.spec
+
+# --- 4. HỆ ĐIỀU HÀNH & IDE ---
+.vscode/
+.idea/
+.DS_Store
